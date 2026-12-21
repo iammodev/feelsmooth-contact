@@ -5,8 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Legal Contact</title>
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
-
   * { box-sizing: border-box; }
 
   :root {
@@ -31,7 +29,15 @@
       radial-gradient(900px 500px at 50% -10%, rgba(145,71,255,.18), transparent 60%),
       var(--bg);
     color: var(--text);
-    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    font-family:
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      Roboto,
+      "Helvetica Neue",
+      Arial,
+      sans-serif;
     -webkit-font-smoothing: antialiased;
   }
 
@@ -168,40 +174,6 @@
     outline-offset: 3px;
   }
 
-  /* ── Footer ── */
-  .divider {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin: 24px 0 16px;
-    color: #4a4a55;
-    font-size: 12px;
-    letter-spacing: .1em;
-    text-transform: uppercase;
-  }
-
-  .divider::before, .divider::after {
-    content: '';
-    flex: 1;
-    height: 1px;
-    background: var(--border);
-  }
-
-  .direct {
-    margin: 0;
-    text-align: center;
-    font-size: 13.5px;
-    color: var(--muted);
-  }
-
-  .direct a {
-    color: var(--accent-hi);
-    text-decoration: none;
-    font-weight: 500;
-  }
-
-  .direct a:hover { text-decoration: underline; }
-
   @media (max-width: 480px) {
     .card { padding: 28px 22px 24px; border-radius: 14px; }
     .card h1 { font-size: 21px; }
@@ -224,7 +196,7 @@
     <div>
       <strong>Please read before sending.</strong>
       This contact form is <strong>only</strong> for serious legal questions.
-      Anything else — fan mail, business offers, general questions, spam —
+      Anything else (fan mail, business offers, general questions, spam)
       will be ignored and deleted without a reply.
     </div>
   </div>
@@ -261,12 +233,6 @@
 
     <button type="submit">Send Legal Inquiry</button>
   </form>
-
-  <div class="divider">or</div>
-
-  <p class="direct">
-    Email directly: <a href="mailto:legal@yourdomain.com">legal@yourdomain.com</a>
-  </p>
 </main>
 
 </body>
